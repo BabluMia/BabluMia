@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 90" width="1000" height="90"><style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.fan{transform-origin:510px 300px;animation:breathe 7s ease-in-out infinite alternate}
+.tassel{transform-origin:510px 300px;animation:swing 4s ease-in-out infinite alternate}
+.glow{animation:glow 5s ease-in-out infinite alternate}
+.petal{opacity:0;animation:fall 10s linear infinite}
+@keyframes breathe{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
+@keyframes swing{from{transform:rotate(3deg)}to{transform:rotate(-3deg)}}
+@keyframes glow{from{opacity:.55}to{opacity:1}}
+@keyframes fall{0%{opacity:0;transform:translate(0,0)}12%{opacity:.9}50%{transform:translate(-18px,110px)}85%{opacity:.9}100%{opacity:0;transform:translate(8px,240px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect width="1000" height="90" fill="#fbfbf9"/><path fill="#8e2a22" d="M103.3 54.3L90.1 49.5A19 19 0 0 1 95.3 41.9L104.7 52.3A5 5 0 0 0 103.3 54.3Z"/><path fill="#c0392b" d="M104.7 52.3L95.3 41.9A19 19 0 0 1 103.4 37.6L106.8 51.1A5 5 0 0 0 104.7 52.3Z"/><path fill="#8e2a22" d="M106.8 51.1L103.4 37.6A19 19 0 0 1 112.6 37.6L109.2 51.1A5 5 0 0 0 106.8 51.1Z"/><path fill="#c0392b" d="M109.2 51.1L112.6 37.6A19 19 0 0 1 120.7 41.9L111.3 52.3A5 5 0 0 0 109.2 51.1Z"/><path fill="#8e2a22" d="M111.3 52.3L120.7 41.9A19 19 0 0 1 125.9 49.5L112.7 54.3A5 5 0 0 0 111.3 52.3Z"/><text x="500.0" y="52" font-size="16" fill="#2b2a31" font-weight="400" text-anchor="middle" font-style="italic">“I turn complex ideas into meaningful digital experiences.”</text><path fill="#8e2a22" d="M887.3 54.3L874.1 49.5A19 19 0 0 1 879.3 41.9L888.7 52.3A5 5 0 0 0 887.3 54.3Z"/><path fill="#c0392b" d="M888.7 52.3L879.3 41.9A19 19 0 0 1 887.4 37.6L890.8 51.1A5 5 0 0 0 888.7 52.3Z"/><path fill="#8e2a22" d="M890.8 51.1L887.4 37.6A19 19 0 0 1 896.6 37.6L893.2 51.1A5 5 0 0 0 890.8 51.1Z"/><path fill="#c0392b" d="M893.2 51.1L896.6 37.6A19 19 0 0 1 904.7 41.9L895.3 52.3A5 5 0 0 0 893.2 51.1Z"/><path fill="#8e2a22" d="M895.3 52.3L904.7 41.9A19 19 0 0 1 909.9 49.5L896.7 54.3A5 5 0 0 0 895.3 52.3Z"/></svg>
