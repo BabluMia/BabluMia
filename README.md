@@ -114,3 +114,8 @@ Hi, I'm **Bablu Mia**, a **Frontend Software Developer** with **3.5+ years** of 
 <p align="center">
   <i>✨ “I turn complex ideas into meaningful digital experiences.” ✨</i>
 </p>
+
+
+<p align="center">
+  <img src="footer.svg" width="100%" alt="Pixel art Japanese garden with a red torii gate, pine trees and a pavilion by the water." />
+</p>
