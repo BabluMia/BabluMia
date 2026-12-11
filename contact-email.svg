@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 150" width="330" height="150"><style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.fan{transform-origin:510px 300px;animation:breathe 7s ease-in-out infinite alternate}
+.tassel{transform-origin:510px 300px;animation:swing 4s ease-in-out infinite alternate}
+.glow{animation:glow 5s ease-in-out infinite alternate}
+.petal{opacity:0;animation:fall 10s linear infinite}
+@keyframes breathe{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
+@keyframes swing{from{transform:rotate(3deg)}to{transform:rotate(-3deg)}}
+@keyframes glow{from{opacity:.55}to{opacity:1}}
+@keyframes fall{0%{opacity:0;transform:translate(0,0)}12%{opacity:.9}50%{transform:translate(-18px,110px)}85%{opacity:.9}100%{opacity:0;transform:translate(8px,240px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect width="330" height="150" fill="#fbfbf9"/><rect x="14" y="8" width="302" height="128" rx="14" fill="#ffffff" stroke="#111111" stroke-width="2"/><g transform="translate(146.0 24) scale(0.1484)" color="#c0392b"><path fill="currentColor" d="M224 48H32a8 8 0 0 0-8 8v136a16 16 0 0 0 16 16h176a16 16 0 0 0 16-16V56a8 8 0 0 0-8-8m-8 144H40V74.19l82.59 75.71a8 8 0 0 0 10.82 0L216 74.19z"/></g><text x="165.0" y="90" font-size="17" fill="#111111" font-weight="700" text-anchor="middle">Email</text><text x="165.0" y="116" font-size="13" fill="#5b6270" font-weight="400" text-anchor="middle">bablumiah2000@gmail.com</text></svg>
