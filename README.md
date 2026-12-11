@@ -2,20 +2,9 @@
 <!--        BABLU MIA PROFILE        -->
 <!-- =============================== -->
 
-<!-- 🔥 Animated Developer Cover Banner -->
+<!-- Doodle cover banner -->
 <p align="center">
-  <img 
-    src="https://capsule-render.vercel.app/api?type=waving&height=250&text=Bablu%20Mia&fontAlignY=40&desc=Software%20Developer%20%7C%20Frontend%20Engineer&descAlignY=60&animation=twinkling&color=gradient"
-    width="100%"
-  />
-</p>
-
-<!-- Typing Animation Intro -->
-<p align="center">
-  <img 
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=700&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Bablu+Mia+%F0%9F%91%8B;Software+Developer+%7C+Frontend+Engineer;Building+SaaS%2C+E-commerce+%26+Fintech+Platforms;Clean+UI%2C+Fast+Performance%2C+Real+Products"
-    alt="Typing SVG"
-  />
+  <img src="banner.svg" width="100%" alt="Bablu Mia, Software Developer and Frontend Engineer. Building SaaS, e-commerce and custom software." />
 </p>
 
 ---
