@@ -9,16 +9,9 @@
 
 ---
 
-## 👨‍💻 About Me
-
-Hi, I'm **Bablu Mia**, a **Frontend Software Developer** with **3.5+ years** of experience designing and shipping production web applications end to end — from Django APIs and data models to responsive React and Vue frontends.
-
-- ⚡ Revenue-generating SaaS, e-commerce & fintech platforms serving 100+ daily users
-- 🔐 Role-based access control, invoicing & reporting modules
-- 🎨 Real-time features with clean, maintainable TypeScript
-
-📍 Based in **Dhaka, Bangladesh**  
-💼 Working at **Devsstream Limited** *(Feb 2022 — Present)*  
+<p align="center">
+  <img src="about.svg" width="100%" alt="About me: Bablu Mia, frontend software developer in Dhaka, working at Devsstream Limited. 3.5+ years of experience, 100+ daily users served, 3 featured projects. I design and ship production web apps end to end, from Django APIs and data models to responsive React and Vue frontends: SaaS, e-commerce and fintech platforms with role-based access control, invoicing and reporting, in clean, maintainable TypeScript." />
+</p>
 
 ---
 
