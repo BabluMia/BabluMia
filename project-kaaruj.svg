@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 266" width="1000" height="266"><style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.fan{transform-origin:510px 300px;animation:breathe 7s ease-in-out infinite alternate}
+.tassel{transform-origin:510px 300px;animation:swing 4s ease-in-out infinite alternate}
+.glow{animation:glow 5s ease-in-out infinite alternate}
+.petal{opacity:0;animation:fall 10s linear infinite}
+@keyframes breathe{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
+@keyframes swing{from{transform:rotate(3deg)}to{transform:rotate(-3deg)}}
+@keyframes glow{from{opacity:.55}to{opacity:1}}
+@keyframes fall{0%{opacity:0;transform:translate(0,0)}12%{opacity:.9}50%{transform:translate(-18px,110px)}85%{opacity:.9}100%{opacity:0;transform:translate(8px,240px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect width="1000" height="266" fill="#fbfbf9"/><rect x="44" y="28" width="912" height="210" rx="14" fill="#ffffff" stroke="#111111" stroke-width="2"/><text x="68" y="66" font-size="20" fill="#111111" font-weight="700" ><tspan fill="#c0392b">Kaaruj</tspan></text><text x="156" y="66" font-size="13" fill="#5b6270" font-weight="400" >Multi-Outlet Commerce Operations Platform</text><circle cx="72" cy="99" r="3.5" fill="#c0392b"/><text x="86" y="104" font-size="13.5" fill="#2b2a31" font-weight="400" >Purpose-built commerce ops platform: inventory, POS invoicing, customers, purchase/requisition flows</text><text x="86" y="126" font-size="13.5" fill="#2b2a31" font-weight="400" >and role-based access</text><circle cx="72" cy="147" r="3.5" fill="#c0392b"/><text x="86" y="152" font-size="13.5" fill="#2b2a31" font-weight="400" >Multi-outlet operations keeping stock, staff, sales, returns and reporting accurate across locations</text><circle cx="72" cy="173" r="3.5" fill="#c0392b"/><text x="86" y="178" font-size="13.5" fill="#2b2a31" font-weight="400" >Outlet-specific catalogs and outlet-to-outlet product transfers</text><text x="68" y="216" font-size="12.5" fill="#5b6270" font-weight="400" >Tech: React, Vue, TypeScript, Nuxt, Next.js</text><text x="932" y="216" font-size="13" fill="#c0392b" font-weight="700" text-anchor="end">kaaruj.com →</text></svg>
